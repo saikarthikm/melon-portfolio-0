@@ -1,59 +1,334 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
-    <title>Melon's Melons</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mallareddi Sai Karthik — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      const savedTheme = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia(
+        "(prefers-color-scheme: dark)",
+      ).matches;
+      if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
   </head>
   <body>
     <header>
-      <h1>Car Thick</h1>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+      <div class="header-top">
+        <div>
+          <h1>Mallareddi Sai Karthik</h1>
+          <div class="subtitle">
+            Frontend &amp; Web Developer · Hyderabad, India
+          </div>
+        </div>
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode">
+          Dark Mode
+        </button>
+      </div>
+
+      <nav class="links">
+        <a href="https://github.com/saikarthikm" target="_blank" rel="noopener"
+          >GitHub ↗</a
+        >
+        <!-- Replace # with your LinkedIn URL and email address when ready -->
+        <a href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="#">Email ↗</a>
       </nav>
     </header>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>A Confused fuck with an ignition issue.</p>
+    <hr />
+
+    <section class="about">
+      <h2>01 // About</h2>
+      <p>
+        Versatile, skillful and well learned professional with over seven years
+        experience in Technology, Sales & Marketing and Project Coordination &
+        Support. I focus on building clean and well documented results,
+        communicated in a well structured manner.
+      </p>
     </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
+    <hr />
+
+    <section>
+      <h2>02 // Client &amp; Deployed Projects</h2>
+
       <div class="project">
-        <a href="https://omnifood-melonmusk.netlify.app/" target="#">🍕</a>
-        <p>First Project</p>
+        <div class="project-header">
+          <span class="project-title">Hera Digital Media</span>
+          <span class="project-links">
+            <a
+              href="https://heradigitalmedia.com/"
+              target="_blank"
+              rel="noopener"
+              >[Live Site ↗]</a
+            >
+          </span>
+        </div>
+        <p class="project-desc">
+          Worked directly with the client, static website showcasing their
+          capabilities, customer testimonials and a contact system directed to
+          the client's team.
+        </p>
+        <div class="tags">
+          <span class="tag">Client</span>
+          <span class="tag">HTML</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
       </div>
 
       <div class="project">
-        <a href="https://todo-melon.netlify.app/" target="#">📝</a>
-        <p>Practice Project by Sak</p>
+        <div class="project-header">
+          <span class="project-title">Todo App</span>
+          <span class="project-links">
+            <a
+              href="https://todo-melon.netlify.app/"
+              target="_blank"
+              rel="noopener"
+              >[Live Demo ↗]</a
+            >
+          </span>
+        </div>
+        <p class="project-desc">
+          Task and to-do web application deployed on Netlify for tracking daily
+          items.
+        </p>
+        <div class="tags">
+          <span class="tag">Personal/Public</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">React.js</span>
+          <span class="tag">GOlang</span>
+          <span class="tag">Neon</span>
+          <span class="tag">Netlify</span>
+          <span class="tag">Render</span>
+        </div>
       </div>
 
       <div class="project">
-        <a href="https://today-i-learned-melonmusk.netlify.app/" target="#"
-          >📝</a
-        >
-        <p>Today I Learned</p>
+        <div class="project-header">
+          <span class="project-title">Melon Hospital</span>
+          <span class="project-links">
+            <a
+              href="https://melon-hospital.netlify.app/"
+              target="_blank"
+              rel="noopener"
+              >[Live Demo ↗]</a
+            >
+          </span>
+        </div>
+        <p class="project-desc">
+          Healthcare-themed web interface and layout hosted on Netlify.
+        </p>
+        <div class="tags">
+          <span class="tag">Personal/Public</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">React.js</span>
+          <span class="tag">Netlify</span>
+        </div>
       </div>
 
       <div class="project">
-        <a href="https://melon-hospital.netlify.app/" target="#">📝</a>
-        <p>Melon Hospital</p>
+        <div class="project-header">
+          <span class="project-title">Today I Learned</span>
+          <span class="project-links">
+            <a
+              href="https://today-i-learned-melonmusk.netlify.app/"
+              target="_blank"
+              rel="noopener"
+              >[Live Demo ↗]</a
+            >
+          </span>
+        </div>
+        <p class="project-desc">
+          Compact knowledge-sharing and note feed web app deployed on Netlify.
+        </p>
+        <div class="tags">
+          <span class="tag">Personal/Public</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">React.js</span>
+          <span class="tag">Netlify</span>
+          <span class="tag">Supabase</span>
+        </div>
       </div>
 
       <div class="project">
-        <a href="https://heradigitalmedia.com/" target="#">🧑‍🏫</a>
-        <p>First Real World Project</p>
+        <div class="project-header">
+          <span class="project-title">Omnifood</span>
+          <span class="project-links">
+            <a
+              href="https://omnifood-melonmusk.netlify.app/"
+              target="_blank"
+              rel="noopener"
+              >[Live Demo ↗]</a
+            >
+          </span>
+        </div>
+        <p class="project-desc">
+          Responsive food-service landing page and multi-section web layout on
+          Netlify.
+        </p>
+        <div class="tags">
+          <span class="tag">Personal/Public</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Netlify</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <span class="project-title">Forkify</span>
+          <span class="project-links">
+            <a
+              href="https://forkify-melonmusk.netlify.app/"
+              target="_blank"
+              rel="noopener"
+              >[Live Demo ↗]</a
+            >
+          </span>
+        </div>
+        <p class="project-desc">
+          Recipe search and browsing web application deployed on Netlify.
+        </p>
+        <div class="tags">
+          <span class="tag">Learning</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">React.js</span>
+          <span class="tag">Netlify</span>
+        </div>
       </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: your@email.com</p>
+    <hr />
+
+    <section>
+      <h2>03 // Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-label">Frontend</div>
+        <div>HTML, CSS, JavaScript, React.js, Tailwind CSS</div>
+
+        <div class="skill-label">State &amp; APIs</div>
+        <div>useState, useReducer, Context API, RESTful APIs, Postman</div>
+
+        <div class="skill-label">Backend &amp; DB</div>
+        <div>Enterprise Java, Spring, JDBC, PostgreSQL, MySQL</div>
+
+        <div class="skill-label">Tools &amp; Deploy</div>
+        <div>Git, GitHub, Netlify, Vercel</div>
+      </div>
     </section>
 
-    <footer>© melonmusk0</footer>
+    <hr />
+
+    <section>
+      <h2>04 // Experience</h2>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title"
+            >Project Coordinator — Visight Technologies</span
+          >
+          <span class="role-date">Apr 2021 – Aug 2024 · Hyderabad</span>
+        </div>
+        <ul class="role-list">
+          <li>
+            Managed daily retention operations, task scheduling, and a 3-person
+            team to maintain client accounts.
+          </li>
+          <li>
+            Built and maintained a centralized master database and daily Google
+            Sheets reporting dashboards for cross-team visibility.
+          </li>
+          <li>
+            Standardized payables/receivables communication workflows and
+            resolved customer escalations within a 1–3 hour turnaround.
+          </li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title"
+            >Executive, Sales &amp; Marketing — NASSCOM</span
+          >
+          <span class="role-date">Apr 2017 – Oct 2020 · Hyderabad</span>
+        </div>
+        <ul class="role-list">
+          <li>
+            Acted as the liaison between regional teams and design teams to
+            build and launch websites for regional conferences.
+          </li>
+          <li>
+            Maintained structured member/client databases to drive targeted
+            campaigns, sponsorships, and 80% account retention.
+          </li>
+          <li>
+            Managed digital presence and monthly newsletter campaigns for
+            Hyderabad and Vizag startup incubator initiatives.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <hr />
+
+    <section>
+      <h2>05 // Education &amp; Certifications</h2>
+      <div class="skills-grid">
+        <div class="skill-label">2012 – 2016</div>
+        <div>
+          <strong>BTech in Computer Science &amp; Engineering</strong> — Andhra
+          University, Visakhapatnam
+        </div>
+
+        <div class="skill-label">Development</div>
+        <div>
+          React &amp; Next.js, JavaScript, and HTML &amp; CSS (Jonas
+          Schmedtmann)
+        </div>
+
+        <div class="skill-label">Other</div>
+        <div>
+          Digital Marketing (Google Digital Garage) · Negotiation &amp; Conflict
+          Resolution (IPL)
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <footer>Mallareddi Sai Karthik · Built with static HTML &amp; CSS.</footer>
+
+    <script>
+      const toggleBtn = document.getElementById("theme-toggle");
+      const root = document.documentElement;
+
+      function updateButtonText() {
+        const isDark = root.getAttribute("data-theme") === "dark";
+        toggleBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
+      }
+
+      updateButtonText();
+
+      toggleBtn.addEventListener("click", () => {
+        const isDark = root.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          root.removeAttribute("data-theme");
+          localStorage.setItem("theme", "light");
+        } else {
+          root.setAttribute("data-theme", "dark");
+          localStorage.setItem("theme", "dark");
+        }
+        updateButtonText();
+      });
+    </script>
   </body>
 </html>
